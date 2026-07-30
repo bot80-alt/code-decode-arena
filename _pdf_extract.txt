@@ -1,0 +1,783 @@
+PAGES 31
+
+===== PAGE 1 =====
+
+ 
+   EASY LEVEL (10 QUESTIONS) 
+EASY 1: Smart Parking Slot Allocation 
+Industry Scenario 
+Shopping malls, airports, and corporate offices use smart parking systems. Cameras 
+detect vehicles entering the parking area, and the system automatically assigns parking 
+slots. 
+During peak hours, manual allocation creates: 
+Long waiting queues 
+Wrong slot allocation 
+Difficulty tracking empty spaces 
+The company wants an automated slot management system. 
+Problem Statement 
+You are given a parking area containing numbered slots. 
+Develop a system that manages vehicle parking operations. 
+The system must support: 
+Vehicle Entry 
+When a vehicle arrives: 
+Assign the nearest available slot. 
+Store vehicle details. 
+Vehicle Exit 
+When a vehicle leaves: 
+Free the assigned slot. 
+Make it available for new vehicles. 
+Status Check 
+Display: 
+
+===== PAGE 2 =====
+
+Occupied slots 
+Available slots 
+Current vehicle allocation 
+Constraints 
+Number of slots: 
+1 ≤ N ≤ 500 
+Operations: 
+1 ≤ Q ≤ 10000 
+Operations: 
+ARRIVE 
+EXIT 
+STATUS 
+Rules: 
+Lowest numbered available slot should always be selected. 
+Same vehicle cannot occupy multiple slots. 
+Unknown vehicle exit requests should be rejected. 
+Released slots must immediately become available. 
+Multiple arrivals should follow input order. 
+Complete sorting of slots after every operation is not allowed. 
+Expected Output 
+PARKING STATUS 
+ 
+Slot 1 : TN01AB1234 
+Slot 2 : EMPTY 
+Slot 3 : TN02XY5678 
+ 
+
+===== PAGE 3 =====
+
+Available Slots: 
+1 
+EASY 2: Student Performance Analyzer 
+Industry Scenario 
+Universities use automated systems to analyze student performance instead of manually 
+preparing reports. 
+The system helps teachers identify: 
+Top performers 
+Weak areas 
+Grade distribution 
+Problem Statement 
+Create a student analysis system. 
+Given marks of students: 
+The system should: 
+Calculate grades 
+Ignore invalid marks 
+Identify highest score 
+Generate performance summary 
+Constraints 
+Students: 
+1 ≤ S ≤ 10000 
+Marks: 
+0 ≤ Mark ≤ 100 
+Rules: 
+Marks below 0 or above 100 are invalid. 
+Students with equal marks receive the same rank. 
+
+===== PAGE 4 =====
+
+Missing marks should not affect other students. 
+Grade calculation: 
+90-100 A 
+75-89 B 
+60-74 C 
+Below 60 D 
+Expected Output 
+STUDENT REPORT 
+ 
+A Grade : 25 Students 
+B Grade : 40 Students 
+C Grade : 20 Students 
+ 
+Top Score: 
+98 
+ 
+Performance: 
+GOOD 
+EASY 3: Employee Attendance Monitoring 
+Industry Scenario 
+Companies use biometric attendance systems to calculate employee working hours and 
+identify attendance issues. 
+Problem Statement 
+Analyse employee attendance records and generate daily/monthly status. 
+Input: 
+Employee ID 
+
+===== PAGE 5 =====
+
+Login Time 
+Logout Time 
+Date 
+Generate: 
+Present/Absent 
+Working hours 
+Attendance percentage 
+Constraints 
+Employees: 
+1 ≤ E ≤ 5000 
+Records: 
+1 ≤ R ≤ 100000 
+Rules: 
+Less than 4 hours = Half Day. 
+Missing logout requires verification. 
+Duplicate attendance entries ignored. 
+Holidays should not reduce attendance percentage. 
+Output 
+ATTENDANCE SUMMARY 
+ 
+Employee: 
+E102 
+ 
+Present: 
+24 Days 
+ 
+
+===== PAGE 6 =====
+
+Absent: 
+2 Days 
+ 
+Status: 
+GOOD 
+EASY 4: Password Strength Analyzer 
+Industry Scenario 
+Companies require secure passwords for employee accounts. 
+A security tool checks password quality before accepting it. 
+Problem Statement 
+Develop a password evaluation system. 
+Check: 
+Length 
+Uppercase letters 
+Numbers 
+Special characters 
+Repeated patterns 
+Constraints 
+Password: 
+1 ≤ Length ≤ 100 
+Rules: 
+Minimum length: 8 characters. 
+Password cannot contain username. 
+More than 3 repeated characters reduce strength. 
+Common passwords should be rejected. 
+Output 
+
+===== PAGE 7 =====
+
+PASSWORD CHECK 
+ 
+ 
+Strength: 
+ 
+███████░░░ 70% 
+ 
+ 
+Status: 
+ 
+STRONG 
+EASY 5: Electricity Bill Calculation 
+Industry Scenario 
+Electricity providers generate millions of monthly bills automatically. 
+Problem Statement 
+Calculate customer electricity bills based on unit consumption. 
+Constraints 
+Units: 
+0 ≤ U ≤ 10000 
+Slab: 
+0-100      ₹2 
+101-300    ₹5 
+Above300   ₹8 
+Rules: 
+Current reading cannot be less than previous reading. 
+Invalid meter readings rejected. 
+
+===== PAGE 8 =====
+
+Additional service charges applied. 
+Output 
+ELECTRICITY BILL 
+ 
+Units: 
+350 
+ 
+Amount: 
+₹1800 
+ 
+ 
+ 
+   1. Online Examination Monitoring System 
+Difficulty: Medium 
+Scenario 
+Many universities conduct online examinations. To maintain exam integrity, an AI 
+monitoring system analyses student activity during the exam. 
+The system receives events from: 
+Login activity 
+Camera status 
+Screen behaviour 
+Answer patterns 
+The goal is not to judge students directly, but to generate a risk score for manual review. 
+Problem Statement 
+Design a monitoring module that analyses student exam activity and identifies suspicious 
+behaviour. 
+
+===== PAGE 9 =====
+
+The system should calculate a risk level based on multiple activities: 
+Camera disconnection 
+Multiple login attempts 
+Unusual answer similarity 
+Long inactivity periods 
+Generate a student risk report. 
+Constraints 
+Students: 1 ≤ S ≤ 100000 
+Events: 1 ≤ E ≤ 10^7 
+Rules: 
+A single abnormal event should not mark a student as cheating. 
+Multiple suspicious events increase risk score. 
+Network failure should be ignored. 
+Similar answer patterns among multiple students increase suspicion. 
+Duplicate activity logs should not affect the score. 
+Risk score must update after every event. 
+Output 
+STUDENT: S102 
+RISK: 75% 
+STATUS: REVIEW 
+ACTION: CHECK 
+ 
+   2. Insurance Claim Risk Assessment 
+Difficulty: Medium 
+Scenario 
+
+===== PAGE 10 =====
+
+Insurance companies receive thousands of claims daily. Before approving claims, they 
+analyse whether a claim requires additional verification. 
+The system studies customer history and claim behaviour. 
+Problem Statement 
+Build a claim evaluation module that calculates claim risk. 
+Input: 
+Customer history 
+Claim amount 
+Previous claims 
+Document verification status 
+The system should classify claims as: 
+Normal 
+Review Required 
+High Risk 
+Constraints 
+Customers: 
+1 ≤ C ≤ 500000 
+Claims: 
+1 ≤ R ≤ 5000000 
+Rules: 
+Frequent claims increase risk. 
+New customers should not automatically be considered risky. 
+Duplicate claims must be detected. 
+Missing documents increase verification priority. 
+Previous claim history of 2 years must be considered. 
+Similar claims from multiple accounts increase risk. 
+
+===== PAGE 11 =====
+
+Output 
+CLAIM: CL501 
+RISK: 82% 
+LEVEL: HIGH 
+ACTION: VERIFY 
+ 
+ 
+   3. Airline Baggage Routing System 
+Difficulty: Advanced Medium 
+Scenario 
+Airlines handle millions of baggage movements between airports. 
+A baggage management system decides the next transfer route to reduce delays and lost 
+baggage. 
+Problem Statement 
+Develop a baggage routing module that finds the best route for a bag based on: 
+Current airport 
+Destination airport 
+Available routes 
+Priority category 
+Constraints 
+Airports: 
+1 ≤ N ≤ 5000 
+Routes: 
+1 ≤ E ≤ 100000 
+Bags: 
+1 ≤ B ≤ 1000000 
+
+===== PAGE 12 =====
+
+Rules: 
+Priority baggage gets preference. 
+Failed routes cannot be selected. 
+Minimum time route should be selected. 
+Equal-time routes should choose minimum cost. 
+Route availability can change dynamically. 
+Duplicate baggage IDs must be rejected. 
+Output 
+BAG: BG102 
+NEXT HUB: DEL 
+TIME: 45 MIN 
+STATUS: ROUTED 
+ 
+   4. Smart Factory Production Scheduling 
+Difficulty: Advanced Medium 
+Scenario 
+Manufacturing industries use automated systems to schedule production orders across 
+multiple machines. 
+Poor scheduling causes: 
+Production delays 
+Machine idle time 
+Increased cost 
+Problem Statement 
+Create a production scheduling module that assigns orders to machines. 
+Consider: 
+Machine availability 
+
+===== PAGE 13 =====
+
+Processing time 
+Order priority 
+Delivery deadline 
+Constraints 
+Machines: 
+1 ≤ M ≤ 10000 
+Orders: 
+1 ≤ O ≤ 100000 
+Rules: 
+High-priority orders must be completed first. 
+Failed machines should not receive tasks. 
+Same priority → shorter processing time first. 
+Machine maintenance periods must be considered. 
+Deadline violations should be minimized. 
+Multiple orders may arrive simultaneously. 
+Output 
+ORDER: P502 
+MACHINE: M20 
+TIME: 3 HOURS 
+STATUS: SCHEDULED 
+ 
+   5. Telecom Network Fault Detection 
+Difficulty: Hard Medium 
+Scenario 
+Telecom companies monitor thousands of network towers and equipment continuously. 
+A small network failure can affect thousands of users, so faults must be detected quickly. 
+
+===== PAGE 14 =====
+
+Problem Statement 
+Develop a network monitoring module that identifies: 
+Faulty towers 
+Affected regions 
+Required recovery action 
+The system analyses: 
+Signal strength 
+Connection failures 
+Tower status 
+Historical fault data 
+Constraints 
+Towers: 
+1 ≤ T ≤ 500000 
+Rules: 
+Multiple tower failures should be correlated. 
+Temporary signal drops should not create alerts. 
+Backup routes should be identified. 
+Fault detection must happen continuously. 
+Historical failure patterns should influence priority. 
+System should handle large-scale updates efficiently. 
+Output 
+TOWER: T502 
+FAULT: SIGNAL LOSS 
+IMPACT: HIGH 
+ACTION: SWITCH ROUTE 
+ 
+
+===== PAGE 15 =====
+
+ 
+ 
+Easy medium level. Question  
+ 
+ 
+Understood. I will keep it in a direct problem statement format suitable for pasting 
+into your event document. 
+1. Smart Hotel Room Allocation System 
+Problem Statement 
+A large hotel chain wants to automate room allocation during peak booking periods. 
+The system receives multiple booking requests and must assign the most suitable 
+available room based on guest priority, room category, and availability. 
+The system should handle: 
+New room bookings 
+Room checkout updates 
+Room availability tracking 
+For every booking request, assign the best possible room according to the given rules. 
+Key Constraints 
+Number of rooms: 1 ≤ R ≤ 10000 
+Number of booking requests: 1 ≤ B ≤ 100000 
+Rules: 
+VIP customers should get higher priority. 
+If multiple customers have the same priority, earlier booking time should be 
+considered. 
+Rooms under maintenance cannot be assigned. 
+Checked-out rooms should immediately become available. 
+Duplicate booking IDs must be rejected. 
+
+===== PAGE 16 =====
+
+A room cannot be assigned to multiple customers at the same time. 
+Output 
+BOOKING: B102 
+ROOM: 405 
+TYPE: DELUXE 
+STATUS: CONFIRMED 
+ 
+2. Hospital Appointment Scheduling System 
+Problem Statement 
+A multi-specialty hospital wants to reduce patient waiting time using an automated 
+appointment scheduling system. 
+The system receives patient requests and assigns appointments based on emergency 
+priority, doctor availability, and booking order. 
+The system should manage: 
+New appointments 
+Cancelled appointments 
+Doctor availability 
+Key Constraints 
+Number of doctors: 1 ≤ D ≤ 10000 
+Number of patients: 1 ≤ P ≤ 100000 
+Rules: 
+Emergency patients should receive first priority. 
+Patients with equal priority should be processed based on booking time. 
+Doctor unavailable slots should not be assigned. 
+Cancelled appointments should immediately free the slot. 
+Duplicate patient bookings should be detected. 
+A doctor cannot handle multiple patients in the same time slot. 
+
+===== PAGE 17 =====
+
+Output 
+PATIENT: P202 
+DOCTOR: D15 
+TIME: 10:30 AM 
+STATUS: CONFIRMED 
+3. Smart Parking Violation Detection System 
+Problem Statement 
+A city traffic department uses camera-based monitoring systems to detect illegal 
+parking violations. 
+The system receives vehicle detection records from multiple locations and identifies 
+vehicles that violate parking rules. 
+The system should analyse: 
+Vehicle number 
+Parking duration 
+Location 
+Allowed parking limit 
+Key Constraints 
+Number of vehicles: 1 ≤ V ≤ 500000 
+Camera records: 1 ≤ C ≤ 1000000 
+Rules: 
+Vehicles exceeding the allowed parking duration should be marked as violations. 
+Emergency vehicles should not generate violations. 
+Duplicate camera detections should be removed. 
+Invalid vehicle numbers should be ignored. 
+The same vehicle appearing in multiple zones should be tracked. 
+Multiple violations from the same vehicle should be grouped. 
+Output 
+
+===== PAGE 18 =====
+
+VEHICLE: TN45AB1234 
+VIOLATION: YES 
+FINE: ₹500 
+STATUS: GENERATED 
+ 
+4. E-Commerce Return Fraud Detection System 
+Problem Statement 
+An online shopping platform wants to identify customers misusing product return 
+policies. 
+The system analyses customer return behaviour and calculates a risk score. 
+The system should consider: 
+Return frequency 
+Product value 
+Previous orders 
+Account behaviour 
+Key Constraints 
+Customers: 1 ≤ C ≤ 100000 
+Orders: 1 ≤ O ≤ 1000000 
+Rules: 
+Frequent returns should increase risk score. 
+High-value product returns should have higher impact. 
+Genuine damaged product claims should be treated separately. 
+Multiple accounts using the same address should increase suspicion. 
+Previous 90 days customer history must be considered. 
+Duplicate return requests should be ignored. 
+Output 
+
+===== PAGE 19 =====
+
+CUSTOMER: C102 
+RISK: 70% 
+ACTION: REVIEW 
+LEVEL: MEDIUM 
+5. ATM Cash Distribution Optimization System 
+Problem Statement 
+A banking network wants to optimize ATM cash refill operations. The system should 
+identify which ATMs require immediate cash replenishment based on usage patterns 
+and current cash availability. 
+The system analyses: 
+Current cash balance 
+Withdrawal frequency 
+Location priority 
+Key Constraints 
+Number of ATMs: 1 ≤ A ≤ 50000 
+Daily transactions: 1 ≤ T ≤ 10000000 
+Rules: 
+ATMs with high withdrawal frequency get higher priority. 
+Cash balance cannot become negative. 
+Failed transactions should not reduce ATM balance. 
+Minimum number of notes should be used during withdrawal. 
+Festival periods should increase demand prediction. 
+Emergency locations should receive priority during shortages. 
+Output 
+ATM: CHN102 
+CASH: LOW 
+ACTION: REFILL 
+
+===== PAGE 20 =====
+
+PRIORITY: HIGH 
+ Hard level problem  
+ 
+   HARD LEVEL — 5 QUESTIONS 
+Expected solving time: ~30 minutes per 
+question 
+Focus: Real industry problem modules (not 
+complete applications) 
+Output: Minimal result (4 lines) 
+1. AI-Based Financial Fraud Pattern 
+Detection 
+Problem Statement 
+A financial institution processes millions of 
+transactions daily. The security team wants an 
+AI-assisted fraud analysis module that 
+identifies abnormal transaction patterns 
+before financial loss occurs. 
+
+===== PAGE 21 =====
+
+The system receives transaction history 
+containing: 
+Customer ID 
+Transaction amount 
+Location 
+Device information 
+Transaction frequency 
+Previous behaviour pattern 
+Develop a fraud detection logic that calculates 
+the risk level of a transaction based on 
+behavioural deviation. 
+Key Constraints 
+Customers: 1 ≤ C ≤ 1,000,000 
+Transactions: 1 ≤ T ≤ 100,000,000 
+Rules: 
+Previous customer behaviour must influence 
+the risk score. 
+
+===== PAGE 22 =====
+
+A single unusual transaction should not 
+immediately mark fraud. 
+Multiple low-value transactions within a short 
+duration should increase risk. 
+Same device used by multiple unrelated 
+accounts should increase suspicion. 
+Duplicate transaction records should be 
+ignored. 
+Risk calculation should support continuous 
+incoming transactions. 
+False positive rate should be minimized. 
+Output 
+CUSTOMER: C102 
+RISK SCORE: 91% 
+LEVEL: CRITICAL 
+ACTION: BLOCK REVIEW 
+2. Autonomous Vehicle Route Decision 
+Module 
+
+===== PAGE 23 =====
+
+Problem Statement 
+An autonomous vehicle system continuously 
+receives sensor information from cameras, 
+LiDAR, and GPS. 
+The vehicle must decide the safest next action 
+based on: 
+Nearby objects 
+Road conditions 
+Traffic signals 
+Vehicle speed 
+Emergency situations 
+Develop a decision module that selects the 
+safest movement action. 
+Key Constraints 
+Sensor events: 1 ≤ E ≤ 10,000,000 
+Rules: 
+
+===== PAGE 24 =====
+
+Emergency objects must receive highest 
+priority. 
+Sensor noise should not directly change 
+decisions. 
+Conflicting sensor inputs require confidence 
+comparison. 
+Decisions must be generated within 
+milliseconds. 
+Previous vehicle movement should influence 
+future decisions. 
+Unsafe routes must be eliminated before 
+selection. 
+Multiple sensor updates may arrive 
+simultaneously. 
+Output 
+VEHICLE: AV102 
+DECISION: BRAKE 
+CONFIDENCE: 94% 
+
+===== PAGE 25 =====
+
+STATUS: SAFE 
+3. Global Supply Chain Risk Prediction 
+Problem Statement 
+A multinational manufacturing company 
+monitors suppliers, transportation networks, 
+and inventory levels to prevent production 
+delays. 
+The system should identify supply chain risks 
+using: 
+Supplier reliability 
+Delivery delays 
+Inventory availability 
+Transportation status 
+Generate a risk prediction for critical 
+suppliers. 
+Key Constraints 
+Suppliers: 1 ≤ S ≤ 500,000 
+
+===== PAGE 26 =====
+
+Shipments: 1 ≤ M ≤ 10,000,000 
+Rules: 
+Repeated small delays should increase risk. 
+Critical suppliers should have higher priority. 
+Alternative suppliers should be considered. 
+Historical delivery performance must 
+influence prediction. 
+Sudden transportation failures should trigger 
+immediate alerts. 
+Duplicate shipment updates should not affect 
+calculations. 
+Risk should update dynamically. 
+Output 
+SUPPLIER: S502 
+RISK: 86% 
+STATUS: DELAY 
+ACTION: SWITCH SOURCE 
+
+===== PAGE 27 =====
+
+4. Large-Scale Network Intrusion Detection 
+Problem Statement 
+A cybersecurity team monitors enterprise 
+network traffic to identify advanced attacks. 
+The system receives: 
+Network connections 
+Source and destination IP 
+Port activity 
+Access patterns 
+User behaviour 
+Develop an intrusion detection module that 
+identifies suspicious communication patterns. 
+Key Constraints 
+Network events: 1 ≤ N ≤ 100,000,000 
+Rules: 
+Multiple attack indicators should increase 
+threat score. 
+
+===== PAGE 28 =====
+
+Normal repeated behaviour should not trigger 
+alerts. 
+Unknown communication paths should be 
+analysed. 
+Historical attack patterns should influence 
+detection. 
+Duplicate network packets should be ignored. 
+Real-time detection should happen without 
+processing old unnecessary data. 
+Internal attacks should have higher severity. 
+Output 
+SOURCE: 192.168.1.25 
+ATTACK: DATA EXFILTRATION 
+THREAT: HIGH 
+ACTION: ISOLATE 
+5. AI Medical Diagnosis Assistance Module 
+Problem Statement 
+
+===== PAGE 29 =====
+
+A healthcare organization wants an AI-assisted 
+decision support module that helps doctors 
+analyse patient information. 
+The system receives: 
+Symptoms 
+Medical history 
+Test results 
+Previous conditions 
+The module should identify possible risk 
+categories and provide confidence scoring. 
+Key Constraints 
+Patients: 1 ≤ P ≤ 1,000,000 
+Rules: 
+Missing medical values should not stop 
+analysis. 
+Previous medical history must influence 
+prediction. 
+
+===== PAGE 30 =====
+
+Similar symptoms may belong to multiple 
+conditions. 
+Rare conditions should not be ignored. 
+Incorrect input data should be detected. 
+Confidence score must be generated with 
+prediction. 
+Sensitive decisions require higher confidence 
+thresholds. 
+Output 
+PATIENT: P102 
+RISK: HIGH 
+CONFIDENCE: 89% 
+ACTION: DOCTOR REVIEW 
+Hard Round Recommendation 
+For a 30-minute hard challenge, give students 
+5 questions and allow them to choose 1–2. 
+
+===== PAGE 31 =====
+
+These are not full projects; each is a real 
+industry problem module where students 
+implement the core logic, decision-making, 
+scoring, optimization, or detection algorithm. 
+ 

@@ -1,0 +1,14 @@
+[project]
+name = "cda-judge"
+version = "0.1.0"
+description = "Code Decode Arena local judge engine"
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=75.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cda_judge*"]
